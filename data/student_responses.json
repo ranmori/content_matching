@@ -1,0 +1,15 @@
+[
+  {"id": 1, "student_ref": "S-1042", "error_description": "Student added 1/4 + 2/6 by adding numerators and denominators directly without finding a common denominator first."},
+  {"id": 2, "student_ref": "S-1043", "error_description": "Student solved x + 5 = 12 by adding 5 to both sides instead of subtracting, getting x = 17."},
+  {"id": 3, "student_ref": "S-1044", "error_description": "Student computed the area of a triangle by multiplying base times height without dividing by two."},
+  {"id": 4, "student_ref": "S-1045", "error_description": "Student converted 3/5 to a percentage by multiplying by 100 without first dividing numerator by denominator, writing 300%."},
+  {"id": 5, "student_ref": "S-1046", "error_description": "Student multiplied two negative numbers and wrote a negative answer instead of a positive one."},
+  {"id": 6, "student_ref": "S-1047", "error_description": "Student found the perimeter of a rectangle by multiplying length times width instead of adding all sides."},
+  {"id": 7, "student_ref": "S-1048", "error_description": "Student evaluated 3 + 4 * 2 by adding first then multiplying, getting 14 instead of following order of operations."},
+  {"id": 8, "student_ref": "S-1049", "error_description": "Student tried to find the missing side of a right triangle by adding the two given sides instead of using the Pythagorean relationship."},
+  {"id": 9, "student_ref": "S-1050", "error_description": "Student calculated 20% of 50 by multiplying 20 times 50 without converting the percent to a decimal first."},
+  {"id": 10, "student_ref": "S-1051", "error_description": "Student subtracted decimals 3.4 minus 1.25 without lining up the decimal points, misaligning the place values."},
+  {"id": 11, "student_ref": "S-1052", "error_description": "Student struggled to translate a word problem about total cost into an algebraic equation and did not know which quantity to assign as the variable."},
+  {"id": 12, "student_ref": "S-1053", "error_description": "Student computed the slope between two points by dividing the x difference by the y difference instead of y over x."},
+  {"id": 13, "student_ref": "S-1054", "error_description": "This is an ambiguous, vague response with no clear mathematical content, just says student was confused."}
+]
